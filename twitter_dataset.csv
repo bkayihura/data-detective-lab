@@ -1,0 +1,16 @@
+Tweet_ID,Username,Tweet Text,Likes,Retweets
+1,Ninete_dev,I love learning Python for data science,120,30
+2,Brian_codes,,45,10
+3,Ninete_dev,Data cleaning is half the job in any project,,5
+4,Divin_ml,Just shipped a new machine learning model today,300,80
+5,dave_sql,SQL joins can be tricky but so satisfying,15,
+6,Ninete_dev,Python is the best language for beginners,90,20
+7,Brian_codes,Debugging is like being a detective in a crime movie,60,12
+8,Alex_ai,AI ethics matters more than ever this year,250,60
+9,Divin_ml,Machine learning without data cleaning is chaos,180,40
+10,dave_sql,Nothing beats a well optimized query,,0
+11,frank_web,Frontend or backend? I love both honestly,75,18
+12,NInete_dev,Python python python everywhere in my code,110,25
+13,Alex_ai,Bias in AI models is a real problem,200,55
+14,,Missing username on this one but text is fine,40,8
+15,Brian_codes,Python decorators finally make sense to me,95,22
